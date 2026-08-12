@@ -1,0 +1,4 @@
+.env
+traffic.db
+database.db
+__pycache__/

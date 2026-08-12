@@ -1,0 +1,8 @@
+Name: Ankita Shankar Thikekar
+Education: B.Sc Information Technology, CGPA 9.23, Dr. D.Y. Patil ACS College
+Skills: Next.js, Tailwind CSS, Python, HTML, CSS, MySQL, Generative AI, Git
+Projects:
+1. Personal Portfolio Website - Built with Next.js, Tailwind CSS, deployed on Vercel
+2. Task Management App - CRUD operations using Next.js and Local Storage
+Certification: Generative AI Fundamentals - Completed
+Goal: Seeking AI Engineer / GenAI Developer fresher role

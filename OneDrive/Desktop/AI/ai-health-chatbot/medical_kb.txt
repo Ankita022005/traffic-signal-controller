@@ -1,0 +1,9 @@
+Symptom: Fever
+Description: Body temperature above normal range, often accompanied by chills or sweating.
+Possible causes: Viral infection, flu, common cold.
+Advice: Stay hydrated, take rest, monitor temperature, and consult a doctor if fever persists for more than 3 days.
+
+Symptom: Headache
+Description: Pain in the head or upper neck.
+Possible causes: Stress, dehydration, migraine, lack of sleep.
+Advice: Drink water, rest in a quiet room, avoid bright screens.
